@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="HomeWork2" parallel="classes" thread-count="2">
+
+    <test name="formTests">
+        <classes>
+            <class name="FormTests"/>
+        </classes>
+    </test>
+
+    <test name="alertTests">
+        <classes>
+            <class name="AlertTests"/>
+        </classes>
+    </test>
+
+</suite>
